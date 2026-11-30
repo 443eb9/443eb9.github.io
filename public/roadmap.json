@@ -53,10 +53,10 @@
           "selection-tools": "completed"
         },
         {
-          "transform-tools": "in_progress"
+          "transform-tools": "completed"
         },
         {
-          "canvas-controls": "in_progress"
+          "canvas-controls": "completed"
         },
         {
           "lazuli-format": "completed"
@@ -80,7 +80,7 @@
           "undo-redo": "completed"
         },
         {
-          "fluent": "in_progress"
+          "fluent": "completed"
         },
         {
           "cross-platform": "completed"
