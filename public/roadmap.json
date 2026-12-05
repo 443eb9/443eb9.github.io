@@ -113,13 +113,16 @@
           "time-lapse": "todo"
         },
         {
-          "backup-mechanism": "todo"
+          "node-layer-system": "todo"
         },
         {
-          "layer-lock": "todo"
+          "transparency-masks": "todo"
         },
         {
-          "channel-lock": "todo"
+          "filter-layers": "todo"
+        },
+        {
+          "layer-effects": "todo"
         }
       ]
     },
@@ -140,13 +143,13 @@
           "alpha-inheritance": "todo"
         },
         {
-          "transparency-masks": "todo"
+          "backup-mechanism": "todo"
         },
         {
-          "filter-layers": "todo"
+          "layer-lock": "todo"
         },
         {
-          "layer-effects": "todo"
+          "channel-lock": "todo"
         }
       ]
     },
@@ -192,9 +195,6 @@
         },
         {
           "quick-actions": "todo"
-        },
-        {
-          "node-layer-system": "todo"
         }
       ]
     },
