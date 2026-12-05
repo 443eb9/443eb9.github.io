@@ -104,12 +104,6 @@
           "brush-history": "todo"
         },
         {
-          "vector-layers": "todo"
-        },
-        {
-          "text-layout": "todo"
-        },
-        {
           "drawing-guides": "todo"
         },
         {
@@ -198,6 +192,9 @@
         },
         {
           "quick-actions": "todo"
+        },
+        {
+          "node-layer-system": "todo"
         }
       ]
     },
@@ -205,9 +202,6 @@
       "stage": "v?.?.?",
       "codename": "Undetermined far future",
       "items": [
-        {
-          "node-layer-system": "todo"
-        },
         {
           "pixel-art": "todo"
         },
@@ -234,6 +228,12 @@
         },
         {
           "frame-animation": "todo"
+        },
+        {
+          "vector-layers": "todo"
+        },
+        {
+          "text-layout": "todo"
         }
       ]
     }
