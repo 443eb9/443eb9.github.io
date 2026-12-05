@@ -92,10 +92,10 @@
       "codename": "Betula papyrifera",
       "items": [
         {
-          "canvas-navigator": "todo"
+          "canvas-navigator": "completed"
         },
         {
-          "history-dock": "todo"
+          "history-dock": "completed"
         },
         {
           "palette-dock": "todo"
